@@ -1,0 +1,45 @@
+{
+  "ask": "List books mentioned about the French Revolution",
+  "subreddit": "AskHistorians",
+  "interpretation": {
+    "search_intent": "List books mentioned about the French Revolution",
+    "keywords": [
+      "list",
+      "books",
+      "mentioned",
+      "french",
+      "revolution"
+    ],
+    "analysis_mode": "references_books"
+  },
+  "posts": [
+    {
+      "title": "What did Native Americans use to wipe their butts? (This sounds ridiculous but I have a good reason to ask)",
+      "author": "thenormaldude",
+      "score": 18527,
+      "url": "https://www.reddit.com/r/AskHistorians/comments/1n2csrw/what_did_native_americans_use_to_wipe_their_butts/",
+      "created_utc": 1756389103.0,
+      "comments_count": 1,
+      "analysis": {
+        "answer": "[DRY-RUN - No analysis performed]",
+        "items": [],
+        "tags": [],
+        "confidence": 0.0
+      }
+    },
+    {
+      "title": "Can someone please recommend what to start reading so I can finally learn the truth about the USA?",
+      "author": "Away_Celebration1088",
+      "score": 13062,
+      "url": "https://www.reddit.com/r/AskHistorians/comments/1na2ols/can_someone_please_recommend_what_to_start/",
+      "created_utc": 1757173164.0,
+      "comments_count": 1,
+      "analysis": {
+        "answer": "[DRY-RUN - No analysis performed]",
+        "items": [],
+        "tags": [],
+        "confidence": 0.0
+      }
+    }
+  ]
+}

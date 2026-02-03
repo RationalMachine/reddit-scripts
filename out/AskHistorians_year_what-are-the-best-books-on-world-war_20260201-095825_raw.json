@@ -1,0 +1,86 @@
+{
+  "ask": "What are the best books on World War II?",
+  "subreddit": "AskHistorians",
+  "interpretation": {
+    "search_intent": "What are the best books on World War",
+    "keywords": [
+      "best",
+      "books",
+      "world"
+    ],
+    "analysis_mode": "references_books"
+  },
+  "fetch_mode": "top",
+  "fallback_used": true,
+  "posts": [
+    {
+      "title": "What did Native Americans use to wipe their butts? (This sounds ridiculous but I have a good reason to ask)",
+      "author": "thenormaldude",
+      "score": 18524,
+      "url": "https://www.reddit.com/r/AskHistorians/comments/1n2csrw/what_did_native_americans_use_to_wipe_their_butts/",
+      "created_utc": 1756389103.0,
+      "comments_count": 1,
+      "analysis": {
+        "answer": "The post discusses various materials used by Native Americans for personal hygiene, particularly after defecation. It highlights archaeological findings of coprolites (dried poop) found with materials such as smooth river rocks, chewed lechuguilla leaves, cooked prickly pear pads, corn cobs, juniper bark, rabbit fur, soft powdery snow, young leaves from specific plants, and even saplings. The post emphasizes the diversity of practices across different Native American cultures and regions, showcasing their resourcefulness and adaptation to their environments.",
+        "items": [
+          "smooth river rocks",
+          "chewed lechuguilla leaves",
+          "cooked prickly pear pads",
+          "corn cobs",
+          "juniper bark",
+          "rabbit fur",
+          "soft powdery snow",
+          "young leaves from Artemisia frigida",
+          "young leaves from Artemisia filfolia",
+          "sassafras leaves and shoots",
+          "mosses",
+          "guanaco wool"
+        ],
+        "tags": [
+          "Native American culture",
+          "archaeology",
+          "personal hygiene",
+          "ethnobotany"
+        ],
+        "confidence": 0.9
+      }
+    },
+    {
+      "title": "Can someone please recommend what to start reading so I can finally learn the truth about the USA?",
+      "author": "Away_Celebration1088",
+      "score": 13057,
+      "url": "https://www.reddit.com/r/AskHistorians/comments/1na2ols/can_someone_please_recommend_what_to_start/",
+      "created_utc": 1757173164.0,
+      "comments_count": 1,
+      "analysis": {
+        "answer": "The post does not provide specific book recommendations on World War II, but it emphasizes the importance of providing context and historical accuracy when suggesting resources. It suggests that recommendations should be relevant to the specific interest in US history, particularly in the context of World War II.",
+        "items": [],
+        "tags": [
+          "World War II",
+          "US History",
+          "Book Recommendations"
+        ],
+        "confidence": 0.5
+      }
+    },
+    {
+      "title": "Joint Subreddit Statement: The Attack on U.S. Research Infrastructure",
+      "author": "dhowlett1692",
+      "score": 12082,
+      "url": "https://www.reddit.com/r/AskHistorians/comments/1kandgx/joint_subreddit_statement_the_attack_on_us/",
+      "created_utc": 1745931701.0,
+      "comments_count": 1,
+      "analysis": {
+        "answer": "The provided text does not contain any information about books on World War II. It discusses concerns regarding U.S. research infrastructure, particularly in ecology and biology, and the potential impact of administrative changes on research continuity.",
+        "items": [],
+        "tags": [
+          "U.S. research infrastructure",
+          "ecology",
+          "climate change",
+          "USGS"
+        ],
+        "confidence": 0.0
+      }
+    }
+  ]
+}

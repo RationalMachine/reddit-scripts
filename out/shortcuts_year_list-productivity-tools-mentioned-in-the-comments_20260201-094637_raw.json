@@ -1,0 +1,53 @@
+{
+  "ask": "List productivity tools mentioned in the comments",
+  "subreddit": "shortcuts",
+  "interpretation": {
+    "search_intent": "List productivity tools mentioned in the comments",
+    "keywords": [
+      "list",
+      "productivity",
+      "tools",
+      "mentioned",
+      "comments"
+    ],
+    "analysis_mode": "tools/workflows"
+  },
+  "posts": [
+    {
+      "title": "an anti-theft automation i made",
+      "author": "alanlascelles",
+      "score": 4684,
+      "url": "https://www.reddit.com/gallery/1nbi6zw",
+      "created_utc": 1757320090.0,
+      "comments_count": 2,
+      "analysis": {
+        "answer": "The comments do not explicitly mention any specific productivity tools. However, they discuss automation features and settings related to iPhone security and tracking, which could be considered tools in the context of enhancing productivity through security measures.",
+        "items": [],
+        "tags": [
+          "automation",
+          "iPhone security",
+          "productivity"
+        ],
+        "confidence": 0.6
+      }
+    },
+    {
+      "title": "My anti-sms scammer text bot",
+      "author": "Skwashua",
+      "score": 3230,
+      "url": "https://www.reddit.com/gallery/1iqw5q0",
+      "created_utc": 1739723848.0,
+      "comments_count": 1,
+      "analysis": {
+        "answer": "The provided text does not mention any specific productivity tools in the comments.",
+        "items": [],
+        "tags": [
+          "productivity",
+          "tools",
+          "scammers"
+        ],
+        "confidence": 0.1
+      }
+    }
+  ]
+}

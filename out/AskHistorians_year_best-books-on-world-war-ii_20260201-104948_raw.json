@@ -1,0 +1,223 @@
+{
+  "ask": "best books on World War II",
+  "subreddit": "AskHistorians",
+  "source": "search",
+  "search_sort": "relevance",
+  "query_plan": [
+    "world war ii wwii book books books",
+    "world war ii wwii book",
+    "world war ii",
+    "books"
+  ],
+  "query_passes": [
+    {
+      "query": "world war ii wwii book books books",
+      "count": 243
+    }
+  ],
+  "selected_pass": 0,
+  "min_results": 10,
+  "insufficient_results": false,
+  "interpretation": {
+    "search_intent": "best books on World War II",
+    "query_plan": [
+      "world war ii wwii book books books",
+      "world war ii wwii book",
+      "world war ii",
+      "books"
+    ],
+    "extracted_keywords": [
+      "books",
+      "wwii",
+      "book",
+      "second world war",
+      "world war ii",
+      "world war 2"
+    ],
+    "analysis_mode": "references_books"
+  },
+  "posts": [
+    {
+      "title": "books on tank units in world war 2?",
+      "author": "CardinalCatastrophe",
+      "score": 3,
+      "url": "https://www.reddit.com/r/AskHistorians/comments/1n1q3jo/books_on_tank_units_in_world_war_2/",
+      "created_utc": 1756321700.0,
+      "comments_count": 1,
+      "analysis": {
+        "answer": "[DRY-RUN - No analysis performed]",
+        "items": [],
+        "tags": [],
+        "confidence": 0.0
+      }
+    },
+    {
+      "title": "AMA: I am Alex Wellerstein, historian of science and author of the new book THE MOST AWFUL RESPONSIBILITY: TRUMAN AND THE SECRET STRUGGLE FOR CONTROL OF THE ATOMIC AGE — let's talk about the atomic bomb from WWII through the Korean War!",
+      "author": "restricteddata",
+      "score": 365,
+      "url": "https://www.reddit.com/r/AskHistorians/comments/1pewzau/ama_i_am_alex_wellerstein_historian_of_science/",
+      "created_utc": 1764946151.0,
+      "comments_count": 2,
+      "analysis": {
+        "answer": "[DRY-RUN - No analysis performed]",
+        "items": [],
+        "tags": [],
+        "confidence": 0.0
+      }
+    },
+    {
+      "title": "What books are the best books to get casual history fans hooked on your favorite era of history?",
+      "author": "thoughtfulohioreader",
+      "score": 21,
+      "url": "https://www.reddit.com/r/AskHistorians/comments/1oe57t2/what_books_are_the_best_books_to_get_casual/",
+      "created_utc": 1761230769.0,
+      "comments_count": 3,
+      "analysis": {
+        "answer": "[DRY-RUN - No analysis performed]",
+        "items": [],
+        "tags": [],
+        "confidence": 0.0
+      }
+    },
+    {
+      "title": "My name is John Kinder. I'm here to talk about my new book \"World War Zoos,\" which examines how zoos survived the horrors of World War II, from bombings and military occupation to shortages of food, animals, and workers. AMA!",
+      "author": "Prof_John_M_Kinder",
+      "score": 1466,
+      "url": "https://www.reddit.com/r/AskHistorians/comments/1ligsyk/my_name_is_john_kinder_im_here_to_talk_about_my/",
+      "created_utc": 1750685854.0,
+      "comments_count": 2,
+      "analysis": {
+        "answer": "[DRY-RUN - No analysis performed]",
+        "items": [],
+        "tags": [],
+        "confidence": 0.0
+      }
+    },
+    {
+      "title": "History books vs Videos, which one should I choose?",
+      "author": "Wooden-Awareness-915",
+      "score": 0,
+      "url": "https://www.reddit.com/r/AskHistorians/comments/1qllric/history_books_vs_videos_which_one_should_i_choose/",
+      "created_utc": 1769257752.0,
+      "comments_count": 1,
+      "analysis": {
+        "answer": "[DRY-RUN - No analysis performed]",
+        "items": [],
+        "tags": [],
+        "confidence": 0.0
+      }
+    },
+    {
+      "title": "Is it better to read university history textbooks or just regular history books?",
+      "author": "Pizzatimelover1959",
+      "score": 25,
+      "url": "https://www.reddit.com/r/AskHistorians/comments/1qa1drv/is_it_better_to_read_university_history_textbooks/",
+      "created_utc": 1768143481.0,
+      "comments_count": 1,
+      "analysis": {
+        "answer": "[DRY-RUN - No analysis performed]",
+        "items": [],
+        "tags": [],
+        "confidence": 0.0
+      }
+    },
+    {
+      "title": "What books do you recommend on nuclear weapons history?",
+      "author": "thatinconspicuousone",
+      "score": 5,
+      "url": "https://www.reddit.com/r/AskHistorians/comments/1p3ctdo/what_books_do_you_recommend_on_nuclear_weapons/",
+      "created_utc": 1763765100.0,
+      "comments_count": 2,
+      "analysis": {
+        "answer": "[DRY-RUN - No analysis performed]",
+        "items": [],
+        "tags": [],
+        "confidence": 0.0
+      }
+    },
+    {
+      "title": "Pop history book suggestions?",
+      "author": "LifeFumble",
+      "score": 0,
+      "url": "https://www.reddit.com/r/AskHistorians/comments/1qj9wjh/pop_history_book_suggestions/",
+      "created_utc": 1769028780.0,
+      "comments_count": 1,
+      "analysis": {
+        "answer": "[DRY-RUN - No analysis performed]",
+        "items": [],
+        "tags": [],
+        "confidence": 0.0
+      }
+    },
+    {
+      "title": "The Nazis famously burned books they considered un-German. Were there German, non-jewish authors of which the books were also burned?",
+      "author": "Socratic-Snicker",
+      "score": 21,
+      "url": "https://www.reddit.com/r/AskHistorians/comments/1pjum4a/the_nazis_famously_burned_books_they_considered/",
+      "created_utc": 1765450239.0,
+      "comments_count": 1,
+      "analysis": {
+        "answer": "[DRY-RUN - No analysis performed]",
+        "items": [],
+        "tags": [],
+        "confidence": 0.0
+      }
+    },
+    {
+      "title": "What are some good books about the major conflicts of the 19th and 20th centry?",
+      "author": "Blendi_369",
+      "score": 3,
+      "url": "https://www.reddit.com/r/AskHistorians/comments/1puv5zj/what_are_some_good_books_about_the_major/",
+      "created_utc": 1766604128.0,
+      "comments_count": 1,
+      "analysis": {
+        "answer": "[DRY-RUN - No analysis performed]",
+        "items": [],
+        "tags": [],
+        "confidence": 0.0
+      }
+    },
+    {
+      "title": "What books would you guys recommend for in depth history around the world?",
+      "author": "Spiritual_Tap899",
+      "score": 0,
+      "url": "https://www.reddit.com/r/AskHistorians/comments/1mjrsy2/what_books_would_you_guys_recommend_for_in_depth/",
+      "created_utc": 1754545065.0,
+      "comments_count": 1,
+      "analysis": {
+        "answer": "[DRY-RUN - No analysis performed]",
+        "items": [],
+        "tags": [],
+        "confidence": 0.0
+      }
+    },
+    {
+      "title": "Two questions. Why did most classic literature romanticize full grown adults going after teenage girls, particularly in the 13-17 range? And if you were alive in the 1800s, 1900s, 1910s, and 1920s, was it easy to find books that didn't do this?",
+      "author": "AlboGreece",
+      "score": 0,
+      "url": "https://www.reddit.com/r/AskHistorians/comments/1ph59um/two_questions_why_did_most_classic_literature/",
+      "created_utc": 1765174889.0,
+      "comments_count": 1,
+      "analysis": {
+        "answer": "[DRY-RUN - No analysis performed]",
+        "items": [],
+        "tags": [],
+        "confidence": 0.0
+      }
+    },
+    {
+      "title": "I'm Dr. Kristin Roebuck and I teach history at Cornell University. My new book, Japan Reborn: Race and Eugenics from Empire to Cold War, explains racial politics in Japan and its foreign relations during imperial expansion, World War II, US occupation, and postwar US-Japan alliance. Ask me anything!",
+      "author": "JapanHistProf",
+      "score": 323,
+      "url": "https://www.reddit.com/r/AskHistorians/comments/1oqv4ii/im_dr_kristin_roebuck_and_i_teach_history_at/",
+      "created_utc": 1762523956.0,
+      "comments_count": 2,
+      "analysis": {
+        "answer": "[DRY-RUN - No analysis performed]",
+        "items": [],
+        "tags": [],
+        "confidence": 0.0
+      }
+    }
+  ]
+}

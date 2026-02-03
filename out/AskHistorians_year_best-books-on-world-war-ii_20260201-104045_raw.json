@@ -1,0 +1,83 @@
+{
+  "ask": "best books on World War II",
+  "subreddit": "AskHistorians",
+  "source": "search",
+  "search_sort": "relevance",
+  "query_plan": [
+    "world war ii wwii book books books",
+    "world war ii wwii book",
+    "world war ii",
+    "books"
+  ],
+  "query_passes": [
+    {
+      "query": "world war ii wwii book books books",
+      "count": 243
+    }
+  ],
+  "selected_pass": 0,
+  "min_results": 10,
+  "insufficient_results": false,
+  "interpretation": {
+    "search_intent": "best books on World War II",
+    "query_plan": [
+      "world war ii wwii book books books",
+      "world war ii wwii book",
+      "world war ii",
+      "books"
+    ],
+    "extracted_keywords": [
+      "books",
+      "second world war",
+      "book",
+      "world war 2",
+      "world war ii",
+      "wwii"
+    ],
+    "analysis_mode": "references_books"
+  },
+  "posts": [
+    {
+      "title": "books on tank units in world war 2?",
+      "author": "CardinalCatastrophe",
+      "score": 3,
+      "url": "https://www.reddit.com/r/AskHistorians/comments/1n1q3jo/books_on_tank_units_in_world_war_2/",
+      "created_utc": 1756321700.0,
+      "comments_count": 1,
+      "analysis": {
+        "answer": "[DRY-RUN - No analysis performed]",
+        "items": [],
+        "tags": [],
+        "confidence": 0.0
+      }
+    },
+    {
+      "title": "AMA: I am Alex Wellerstein, historian of science and author of the new book THE MOST AWFUL RESPONSIBILITY: TRUMAN AND THE SECRET STRUGGLE FOR CONTROL OF THE ATOMIC AGE — let's talk about the atomic bomb from WWII through the Korean War!",
+      "author": "restricteddata",
+      "score": 356,
+      "url": "https://www.reddit.com/r/AskHistorians/comments/1pewzau/ama_i_am_alex_wellerstein_historian_of_science/",
+      "created_utc": 1764946151.0,
+      "comments_count": 1,
+      "analysis": {
+        "answer": "[DRY-RUN - No analysis performed]",
+        "items": [],
+        "tags": [],
+        "confidence": 0.0
+      }
+    },
+    {
+      "title": "What books are the best books to get casual history fans hooked on your favorite era of history?",
+      "author": "thoughtfulohioreader",
+      "score": 20,
+      "url": "https://www.reddit.com/r/AskHistorians/comments/1oe57t2/what_books_are_the_best_books_to_get_casual/",
+      "created_utc": 1761230769.0,
+      "comments_count": 1,
+      "analysis": {
+        "answer": "[DRY-RUN - No analysis performed]",
+        "items": [],
+        "tags": [],
+        "confidence": 0.0
+      }
+    }
+  ]
+}

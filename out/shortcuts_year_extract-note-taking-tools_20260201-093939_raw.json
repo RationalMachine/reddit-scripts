@@ -1,0 +1,30 @@
+{
+  "ask": "Extract note-taking tools",
+  "subreddit": "shortcuts",
+  "interpretation": {
+    "search_intent": "Extract note-taking tools",
+    "keywords": [
+      "extract",
+      "note",
+      "taking",
+      "tools"
+    ],
+    "analysis_mode": "tools/workflows"
+  },
+  "posts": [
+    {
+      "title": "an anti-theft automation i made",
+      "author": "alanlascelles",
+      "score": 4687,
+      "url": "https://www.reddit.com/gallery/1nbi6zw",
+      "created_utc": 1757320090.0,
+      "comments_count": 2,
+      "analysis": {
+        "answer": "[DRY-RUN - No analysis performed]",
+        "items": [],
+        "tags": [],
+        "confidence": 0.0
+      }
+    }
+  ]
+}

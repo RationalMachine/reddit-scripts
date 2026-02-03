@@ -1,0 +1,58 @@
+{
+  "ask": "Summarize the main viewpoints on the causes of the French Revolution",
+  "subreddit": "AskHistorians",
+  "interpretation": {
+    "search_intent": "Summarize the main viewpoints on the causes of ...",
+    "keywords": [
+      "summarize",
+      "main",
+      "viewpoints",
+      "causes",
+      "french",
+      "revolution"
+    ],
+    "analysis_mode": "summary"
+  },
+  "posts": [
+    {
+      "title": "What did Native Americans use to wipe their butts? (This sounds ridiculous but I have a good reason to ask)",
+      "author": "thenormaldude",
+      "score": 18522,
+      "url": "https://www.reddit.com/r/AskHistorians/comments/1n2csrw/what_did_native_americans_use_to_wipe_their_butts/",
+      "created_utc": 1756389103.0,
+      "comments_count": 1,
+      "analysis": {
+        "answer": "The post discusses various materials used by Native Americans for personal hygiene, particularly for wiping after defecation. It highlights archaeological findings of coprolites (dried feces) found with different wiping materials, such as smooth river rocks, chewed lechuguilla leaves, cooked prickly pear pads, corn cobs, juniper bark, and remnants of rabbit fur. Additionally, it mentions cultural practices among different tribes, such as using snow, young leaves, saplings, and mosses. The findings suggest a diverse range of natural materials were utilized based on regional availability and cultural preferences.",
+        "items": [
+          "Eagle Cave excavation report",
+          "Mesa Verde National Park excavation report",
+          "Human Relations Area Files (HRAF) database"
+        ],
+        "tags": [
+          "Native American culture",
+          "archaeology",
+          "personal hygiene practices"
+        ],
+        "confidence": 0.95
+      }
+    },
+    {
+      "title": "Can someone please recommend what to start reading so I can finally learn the truth about the USA?",
+      "author": "Away_Celebration1088",
+      "score": 13057,
+      "url": "https://www.reddit.com/r/AskHistorians/comments/1na2ols/can_someone_please_recommend_what_to_start/",
+      "created_utc": 1757173164.0,
+      "comments_count": 1,
+      "analysis": {
+        "answer": "The post does not provide any specific viewpoints on the causes of the French Revolution, nor does it contain recommendations for reading materials related to that topic. Instead, it focuses on the request for reading recommendations about the USA, emphasizing the need for historically accurate and relevant sources. Therefore, there is insufficient information regarding the French Revolution.",
+        "items": [],
+        "tags": [
+          "French Revolution",
+          "historical accuracy",
+          "reading recommendations"
+        ],
+        "confidence": 0.0
+      }
+    }
+  ]
+}

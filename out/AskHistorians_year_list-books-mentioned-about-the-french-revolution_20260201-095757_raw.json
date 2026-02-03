@@ -1,0 +1,37 @@
+{
+  "ask": "List books mentioned about the French Revolution",
+  "subreddit": "AskHistorians",
+  "interpretation": {
+    "search_intent": "List books mentioned about the French Revolution",
+    "keywords": [
+      "list",
+      "books",
+      "mentioned",
+      "french",
+      "revolution"
+    ],
+    "analysis_mode": "references_books"
+  },
+  "fetch_mode": "search",
+  "fallback_used": false,
+  "posts": [
+    {
+      "title": "Are there any good overview books about the Fatimids, Ayyubids, and Mamluks?",
+      "author": "3jcm21",
+      "score": 3,
+      "url": "https://www.reddit.com/r/AskHistorians/comments/1qrufz9/are_there_any_good_overview_books_about_the/",
+      "created_utc": 1769839503.0,
+      "comments_count": 1,
+      "analysis": {
+        "answer": "The provided text does not mention any specific books about the French Revolution. It focuses on a request for recommendations regarding the Fatimids, Ayyubids, and Mamluks, along with a reminder for commenters to provide context and justification for their recommendations. Therefore, there is insufficient information to list any books related to the French Revolution.",
+        "items": [],
+        "tags": [
+          "French Revolution",
+          "book recommendations",
+          "historical overview"
+        ],
+        "confidence": 0.0
+      }
+    }
+  ]
+}
